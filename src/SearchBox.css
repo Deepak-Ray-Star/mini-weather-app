@@ -1,0 +1,18 @@
+.SearchBox {
+   text-align: center;
+  
+}
+
+.inputCity{
+   background-color: rgb(52, 53, 55);
+}
+.inputCity .MuiOutlinedInput-root fieldset {
+  border-color: lightblue;
+}
+.inputCity .MuiOutlinedInput-root:hover fieldset {
+  border-color: dodgerblue;
+}
+.inputCity .MuiOutlinedInput-root.Mui-focused fieldset {
+  border-color: blue;
+}
+
